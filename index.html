@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="Images/stopwatch.svg" />
+    <title>Stop Watch</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="stopwatch">
+      <h1 id="displayTime">00:00:00</h1>
+      <div class="buttons">
+        <img src="Images/stop.png" alt="stop" onclick="watchStop()" />
+        <img src="Images/start.png" alt="Play" onclick="watchStart()" />
+        <img src="Images/reset.png" alt="Reset" onclick="watchReset()" />
+        <img
+          src="Images/Lap.svg"
+          alt="Lap"
+          class="lap-icon"
+          onclick="addLap()"
+        />
+      </div>
+      <div class="laps">
+        <h3>Laps</h3>
+        <ul id="lapsList"></ul>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
